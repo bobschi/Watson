@@ -44,3 +44,7 @@ pip-log.txt
 # nix related files
 
 /result
+
+# direnv related files
+
+.direnv/
